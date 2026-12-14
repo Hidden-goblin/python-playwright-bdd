@@ -1,4 +1,4 @@
-# python-palywright-bdd
+# python-playwright-bdd
 Playground to test automation learning with Python, Playwright and BDD
 
 
