@@ -1,0 +1,14 @@
+{
+  "users":
+  {
+    "theuser": {
+
+    },
+    "Adrien": {
+      "first_name": "Adrien",
+      "last_name": "Tester",
+      "email": "adrien.tester@example.com",
+      "password": "thePassw0rd!"
+    }
+  }
+}

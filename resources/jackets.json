@@ -1,0 +1,17 @@
+{
+  "catalog": {
+    "jackets": {
+      "grey_jacket": {
+        "name": "Grey jacket",
+        "price": "55",
+        "currency": "pounds"
+      },
+      "noir_jacket": {
+        "name": "Noir Jacket",
+        "price": "60",
+        "currency": "pounds"
+      }
+    }
+  }
+
+}

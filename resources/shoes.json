@@ -1,0 +1,11 @@
+{
+  "catalog": {
+    "shoes": {
+      "black_heels": {
+        "name": "Black heels",
+        "price": "45",
+        "currency": "pounds"
+      }
+    }
+  }
+}
